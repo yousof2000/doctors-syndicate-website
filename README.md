@@ -17,3 +17,6 @@ The project focuses on clean, well-structured code and interactive user interfac
 - CSS
 - JavaScript
 - Bootstrap
+
+## Notes
+Some dynamic features require an active internet connection or a local server to function properly.
