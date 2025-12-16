@@ -1,5 +1,8 @@
 # Medical Syndicate Website
 
+## My site is live at:
+https://yousof2000.github.io/doctors-syndicate-website/
+
 ## Description
 A responsive and bilingual single-page website for a medical syndicate, developed during a frontend training program.  
 The project focuses on clean, well-structured code and interactive user interface behavior.
